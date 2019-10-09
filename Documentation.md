@@ -1,6 +1,5 @@
 **Register extension**
 ```
-## in presenter use inject
 extensions:
 	- Drago\Application\UI\FactoryExtension
 ```
