@@ -1,7 +1,7 @@
 **Register extension**
 ```
 extensions:
-	- Drago\Application\UI\FactoryExtension
+	- Drago\Application\UI\DI\FactoryExtension
 ```
 
 **Use in presenter or contorl**
